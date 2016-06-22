@@ -20,8 +20,8 @@ The aim is to design a new way of scientific publishing. This wiki is the starti
  * Knowledge conservation (transcript)
 
 # What is needed for todays research?
-Collaboration
-Intelligent databases
+ * Collaboration
+ * Intelligent databases
 
 # Level of access
 # Why should people join?
