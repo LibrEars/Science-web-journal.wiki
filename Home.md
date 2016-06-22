@@ -15,9 +15,9 @@ The aim is to design a new way of scientific publishing. This wiki is the starti
  * Possible censorship
 
 # Reasons to publish
-## Scientific exchange, productivity and competition
-## Reputation and proof of own workforce
-## Knowledge conservation (transcript)
+ * Scientific exchange, productivity and competition
+ * Reputation and proof of own workforce
+ * Knowledge conservation (transcript)
 
 # What is needed for todays research?
 Collaboration
