@@ -2,3 +2,19 @@
 
 # About this wiki
 The aim of the project is to design a new way of scientific data handling and publishing. While the code comes later, features and strategies are discussed here.
+
+## Automatic information-sharing dataset and machine-readability
+
+## How to ensure publishing quality
+
+## How to ensure safety
+
+## Ideas for the implementation
+### Desktop
+* Webbrowser implementation or desktop client
+* WWW or something like [GNUnet](https://gnunet.org/)
+
+### App
+* For public-key exchange (QR-Code)
+* Lab management (inventory)?
+* Documentation (photos)
