@@ -17,8 +17,9 @@ The aim of the project is to design a new way of scientific data handling and pu
 
 Features:
 * Cite and maintain personal library like with [Zotero](https://www.zotero.org/)
-* Version control (git)
-* Timestamps etc. for data 
+* Version control ([git](https://git-scm.com/))
+* Timestamps etc. for data
+* A minimal researcher profile with contributions like on [GitHub](https://github.com/); **no** new fazebook!
 
 ### App
 * For public-key exchange (QR-Code)
