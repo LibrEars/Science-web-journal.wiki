@@ -4,6 +4,7 @@
 The aim of the project is to design a new way of scientific data handling and publishing. While the code comes later, features and strategies are discussed here.
 
 ## Automatic information-sharing dataset and machine-readability
+* [Micropublications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530550/)?
 
 ## How to ensure publishing quality
 
