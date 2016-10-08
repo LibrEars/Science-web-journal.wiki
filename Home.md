@@ -12,12 +12,13 @@ The aim of the project is to design a new way of scientific data handling and pu
 
 ## Ideas for the implementation
 ### Desktop
-* Webbrowser implementation or desktop client
+* Webbrowser implementation or desktop client. GUI and terminal (flexibility is important)
 * WWW or something like [GNUnet](https://gnunet.org/)
 
 Features:
 * Interactive computing and dynamic lab book with code like [jupyter notebook](https://jupyter.org/) and [binder](https://github.com/binder-project/binder)
 * Interactive wiki with sourcecode (how was the plotting done, e.g. [python](https://www.python.org/) and [pandas](http://pandas.pydata.org/)) and database
+* Edit Text with freedom of software (Gui, Vim, Eclipse, LibreOffice etc.)
 * Cite and maintain personal library like with [Zotero](https://www.zotero.org/)
 * Version control ([git](https://git-scm.com/))
 * Timestamps etc. for data
