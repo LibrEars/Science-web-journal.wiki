@@ -39,6 +39,7 @@ Features:
 * Version control ([git](https://git-scm.com/))
 * Timestamps etc. for data
 * A minimal researcher profile with contributions like on [GitHub](https://github.com/); **no** new fazebook!
+* Calendar
 
 ### App
 * For public-key exchange (QR-Code)
