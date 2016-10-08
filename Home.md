@@ -18,7 +18,7 @@ The aim of the project is to design a new way of scientific data handling and pu
 Features:
 * Interactive computing and dynamic lab book with code like [jupyter notebook](https://jupyter.org/) and [binder](https://github.com/binder-project/binder)
 * Interactive wiki with sourcecode (how was the plotting done, e.g. [python](https://www.python.org/) and [pandas](http://pandas.pydata.org/)) and database
-* Edit Text with freedom of software (Gui, Vim, Eclipse, LibreOffice etc.)
+* Edit Text with freedom of software (GUI, Vim, Eclipse, LibreOffice etc.)
 * Cite and maintain personal library like with [Zotero](https://www.zotero.org/)
 * Version control ([git](https://git-scm.com/))
 * Timestamps etc. for data
