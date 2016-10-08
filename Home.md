@@ -16,7 +16,7 @@ The aim of the project is to design a new way of scientific data handling and pu
 * WWW or something like [GNUnet](https://gnunet.org/)
 
 Features:
-* Interactive computing and / dynamic lab book with code like [jupyter notebook](https://jupyter.org/) and [binder](https://github.com/binder-project/binder)
+* Interactive computing and dynamic lab book with code like [jupyter notebook](https://jupyter.org/) and [binder](https://github.com/binder-project/binder)
 * Cite and maintain personal library like with [Zotero](https://www.zotero.org/)
 * Version control ([git](https://git-scm.com/))
 * Timestamps etc. for data
