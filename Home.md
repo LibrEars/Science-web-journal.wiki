@@ -14,6 +14,10 @@ The aim of the project is to design a new way of scientific data handling and pu
 ### Desktop
 * Webbrowser implementation or desktop client
 * WWW or something like [GNUnet](https://gnunet.org/)
+#### Features:
+* Cite and maintain personal library like with [Zotero](https://www.zotero.org/)
+* Version control (git)
+* Timestamps etc. for data 
 
 ### App
 * For public-key exchange (QR-Code)
