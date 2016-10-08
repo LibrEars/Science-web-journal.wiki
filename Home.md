@@ -7,6 +7,10 @@ The aim of the project is to design a new way of scientific data handling and pu
 * [Micropublications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530550/)?
 
 ## How to ensure publishing quality
+* Rating system
+* Keys from universities and institutes as quality seals
+* Peer review
+* Possibility to correct paper after a time interval
 
 ## How to ensure safety
 
