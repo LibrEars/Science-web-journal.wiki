@@ -10,6 +10,18 @@ The aim of the project is to design a new way of scientific data handling and pu
 
 ## How to ensure safety
 
+## Brain-storming on citing and rating system
+There should be more differentiation than just a name on a paper. No more phantom-papers.
+### Hands on points:
+* _Collecting_ data (signature, timestamp)
+* _Evaluation_ of data (signature)
+* _Writing_ (Paper, Thesis, wikibooks) (signature, version control)
+* _Supervising_ in lab (only points for educational work, e.g. looking for undergraduaded) (handshake of two signatures, timestamp)
+
+### Network points
+* _Managment/supervision_ (Groupleader, Prof.) (handshake with several signatures, key from university/institution)
+* _Collaborating_ (organized exchanged scientists, grants, networking) (handshakes)  
+
 ## Ideas for the implementation
 ### Desktop
 * Webbrowser implementation or desktop client. GUI and terminal (flexibility is important)
