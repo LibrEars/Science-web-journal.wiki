@@ -11,7 +11,7 @@ The aim of the project is to design a new way of scientific data handling and pu
 ## How to ensure safety
 
 ## Brain-storming on citing and rating system
-There should be more differentiation than just a name on a paper. No more phantom-papers.
+There should be more differentiation than just a name on a paper (no more phantom-papers).
 ### Hands on points:
 * _Collecting_ data (signature, timestamp)
 * _Evaluation_ of data (signature)
