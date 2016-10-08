@@ -24,7 +24,8 @@ There should be more differentiation than just a name on a paper (no more phanto
 
 ### Network points
 * _Managment/supervision_ (Groupleader, Prof.) (handshake with several signatures, key from university/institution)
-* _Collaborating_ (organized exchanged scientists, grants, networking) (handshakes)  
+* _Collaborating_ (organized exchanged scientists, grants, networking) (handshakes)
+* _Peer-review_ (signature)
 
 ## Ideas for the implementation
 ### Desktop
