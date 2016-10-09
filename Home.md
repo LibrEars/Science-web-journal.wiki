@@ -5,6 +5,7 @@ The aim of the project is to design a new way of scientific data handling and pu
 
 ## Automatic information-sharing dataset and machine-readability
 * [Micropublications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530550/)?
+* [Semantic publishing](http://onlinelibrary.wiley.com/doi/10.1087/2009202/pdf)
 
 ## How to ensure publishing quality
 * Rating system
