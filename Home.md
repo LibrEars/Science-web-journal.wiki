@@ -8,10 +8,14 @@ The aim of the project is to design a new way of scientific data handling and pu
 * [Semantic publishing](http://onlinelibrary.wiley.com/doi/10.1087/2009202/pdf)
 
 ## How to ensure publishing quality
+To archive high-quality publications there is no need of paid journals. With a systematical approach and transparency, false and unprofessional publications can be filtered out. Personal and institutional reputation is linked to the publications as well as the data published. Therefore researchers are encouraged to make an effort. Possibilities to ensure quality include:
 * Rating system
 * Keys from universities and institutes as quality seals
 * Peer review
 * Possibility to correct paper after a time interval
+* Number of citations (after a while)
+* Transparent database
+* ...
 
 ## How to ensure safety
 
@@ -47,3 +51,4 @@ Features:
 * For public-key exchange (QR-Code)
 * Lab management (inventory)?
 * Documentation (photos)
+* Quick access to wiki and data
