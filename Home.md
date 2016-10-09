@@ -21,7 +21,7 @@ To archive high-quality publications there is no need of paid journals. With a s
 
 ## Brain-storming on citing and rating system
 There should be more differentiation than just a name on a paper (no more phantom-papers).
-### Hands on points:
+### Hands-on points:
 * _Collecting_ data (signature, timestamp)
 * _Evaluation_ of data (signature)
 * _Writing_ (Paper, Thesis, wikibooks) (signature, version control)
