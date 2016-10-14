@@ -54,3 +54,6 @@ Features:
 * Lab management (inventory)?
 * Documentation (photos)
 * Quick access to wiki and data
+
+## What is already out there?
+* [Gobby](https://github.com/gobby/gobby)
