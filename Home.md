@@ -58,4 +58,5 @@ Features:
 
 ## What is already out there?
 * [eLabFTW](https://github.com/elabftw/elabftw#readme)
+* [sciNote](https://github.com/biosistemika/scinote-web)
 * [Gobby](https://github.com/gobby/gobby)
