@@ -57,6 +57,7 @@ Features:
 * Quick access to wiki and data
 
 ## What is already out there?
+Just a list of open source software to steal ideas from:
 * [eLabFTW](https://github.com/elabftw/elabftw#readme)
 * [sciNote](https://github.com/biosistemika/scinote-web)
 * [Gobby](https://github.com/gobby/gobby)
