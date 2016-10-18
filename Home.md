@@ -57,4 +57,5 @@ Features:
 * Quick access to wiki and data
 
 ## What is already out there?
+* [eLabFTW](https://github.com/elabftw/elabftw#readme)
 * [Gobby](https://github.com/gobby/gobby)
