@@ -6,6 +6,7 @@ The aim of the project is to design a new way of scientific data handling and pu
 ## Automatic information-sharing dataset and machine-readability
 * [Micropublications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530550/)?
 * [Semantic publishing](http://onlinelibrary.wiley.com/doi/10.1087/2009202/pdf)
+* [Python XML](https://wiki.python.org/moin/PythonXml)
 
 ## How to ensure publishing quality
 To archive high-quality publications there is no need of paid journals. With a systematical approach and transparency, false and unprofessional publications can be filtered out. Personal and institutional reputation is linked to the publications as well as the data published. Therefore researchers are encouraged to make an effort. Possibilities to ensure quality include:
