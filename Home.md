@@ -61,3 +61,4 @@ Just a list of open source software to steal ideas from:
 * [eLabFTW](https://github.com/elabftw/elabftw#readme)
 * [sciNote](https://github.com/biosistemika/scinote-web)
 * [Gobby](https://github.com/gobby/gobby)
+* [reproducible-academic-publications](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks#reproducible-academic-publications)
