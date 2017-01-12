@@ -58,6 +58,7 @@ Features:
 
 ## What is already out there?
 Just a list of open source software to steal ideas from:
+* [MyTardis](https://github.com/mytardis/mytardis)
 * [eLabFTW](https://github.com/elabftw/elabftw#readme)
 * [sciNote](https://github.com/biosistemika/scinote-web)
 * [Gobby](https://github.com/gobby/gobby)
