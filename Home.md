@@ -4,6 +4,7 @@
 The aim of the project is to design a new way of scientific data handling and publishing. While the code comes later, features and strategies are discussed here.
 
 ## Automatic information-sharing dataset and machine-readability
+* [Linked data for scientists with python](https://nbviewer.jupyter.org/github/LibrEars/Linked-data-for-scientists-with-python/blob/master/Linked%20data%20for%20scientists%20with%20python%20-%20Part%201.ipynb)
 * [Micropublications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530550/)?
 * [Semantic publishing](http://onlinelibrary.wiley.com/doi/10.1087/2009202/pdf)
 * [Python XML](https://wiki.python.org/moin/PythonXml)
